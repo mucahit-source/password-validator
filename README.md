@@ -20,7 +20,7 @@ Python ile yazılmış, şifreleri kurallara göre doğrulayan ve otomatik şifr
 
 1. Depoyu klonlayın:
 '''bash'''
-git clone https://github.com/KULLANICI_ADIN/password-validator.git
+git clone  https://github.com/mucahit-source/password-validator.git
 
 2. Python 3 yüklü olduğundan emin olun.
 
